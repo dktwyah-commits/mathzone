@@ -1,7 +1,10 @@
-      - name: Pasang ikon
-        run: |
-          mkdir -p src/app/src/main/res/drawable
-          cp ic_launcher.xml src/app/src/main/res/drawable/ic_launcher.xml
-          M=src/app/src/main/AndroidManifest.xml
-          sed -i -E 's/android:(icon|roundIcon)="[^"]*"//g' $M
-          sed -i 's|<application|<application android:icon="@drawable/ic_launcher" android:roundIcon="@drawable/ic_launcher"|' $M
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp" android:height="120dp"
+    android:viewportWidth="120" android:viewportHeight="120">
+  <path android:fillColor="#374151"
+      android:pathData="M26,0H94A26,26 0 0 1 120,26V94A26,26 0 0 1 94,120H26A26,26 0 0 1 0,94V26A26,26 0 0 1 26,0Z"/>
+  <path android:pathData="M34,34L86,86" android:strokeColor="#F9FAFB"
+      android:strokeWidth="14" android:strokeLineCap="round"/>
+  <path android:pathData="M86,34L34,86" android:strokeColor="#9CA3AF"
+      android:strokeWidth="14" android:strokeLineCap="round"/>
+</vector>      
