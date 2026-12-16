@@ -9,7 +9,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Ekstrak zip
-        run: unzip -q MathZone-Android-Ready-to-Build.zip -d src
+        run: unzip -q ./*.zip -d src
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
